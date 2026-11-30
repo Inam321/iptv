@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-11-29T09:38:10Z",
+  "updated_at": "2026-11-30T10:46:40Z",
   "playlists": [
     {
       "file": "news.m3u",
       "title": "India + Pakistan News",
       "streams_tested": 658,
-      "channels_working": 297,
+      "channels_working": 294,
       "kept_previous": false,
       "top_failures": {
-        "segment HTTP 404": 36,
-        "HTTP 403": 22,
-        "HTTP 404": 17,
+        "segment HTTP 404": 38,
+        "HTTP 403": 23,
+        "HTTP 404": 14,
         "unreachable (timed out)": 14,
         "HTTP 400": 4
       }
@@ -19,25 +19,25 @@
       "file": "music.m3u",
       "title": "India + Pakistan Music",
       "streams_tested": 121,
-      "channels_working": 52,
+      "channels_working": 49,
       "kept_previous": false,
       "top_failures": {
-        "segment HTTP 404": 8,
-        "HTTP 404": 4,
+        "segment HTTP 404": 7,
+        "HTTP 404": 6,
         "HTTP 403": 4,
         "TimeoutError": 2,
-        "too little data": 1
+        "unreachable ([Errno -5] No address associated with ho)": 1
       }
     },
     {
       "file": "movies.m3u",
       "title": "India + Pakistan Movies",
       "streams_tested": 115,
-      "channels_working": 48,
+      "channels_working": 49,
       "kept_previous": false,
       "top_failures": {
-        "segment HTTP 404": 10,
         "HTTP 403": 8,
+        "segment HTTP 404": 7,
         "RemoteDisconnected": 5,
         "HTTP 404": 1,
         "segment HTTP 403": 1
@@ -46,13 +46,13 @@
     {
       "file": "entertainment.m3u",
       "title": "India + Pakistan Entertainment",
-      "streams_tested": 252,
-      "channels_working": 121,
+      "streams_tested": 254,
+      "channels_working": 122,
       "kept_previous": false,
       "top_failures": {
-        "HTTP 403": 11,
-        "segment HTTP 404": 11,
-        "HTTP 404": 10,
+        "HTTP 403": 14,
+        "HTTP 404": 12,
+        "segment HTTP 404": 10,
         "unreachable (timed out)": 7,
         "HTTP 400": 4
       }
@@ -61,11 +61,12 @@
       "file": "kids.m3u",
       "title": "India + Pakistan Kids",
       "streams_tested": 19,
-      "channels_working": 10,
+      "channels_working": 8,
       "kept_previous": false,
       "top_failures": {
         "empty response": 3,
-        "segment HTTP 404": 1,
+        "segment HTTP 404": 3,
+        "HTTP 451": 1,
         "RemoteDisconnected": 1,
         "unreachable (timed out)": 1
       }
@@ -78,22 +79,21 @@
       "kept_previous": false,
       "top_failures": {
         "empty response": 6,
-        "unreachable (timed out)": 2,
-        "unreachable ([Errno 113] No route to host)": 1
+        "unreachable (timed out)": 3
       }
     },
     {
       "file": "sports.m3u",
       "title": "International Sports",
-      "streams_tested": 660,
-      "channels_working": 260,
+      "streams_tested": 667,
+      "channels_working": 250,
       "kept_previous": false,
       "top_failures": {
         "HTTP 403": 90,
-        "unreachable (timed out)": 52,
+        "unreachable (timed out)": 58,
+        "HTTP 404": 39,
         "segment HTTP 414": 39,
-        "HTTP 404": 38,
-        "segment HTTP 404": 14
+        "HTTP 400": 18
       }
     }
   ]
