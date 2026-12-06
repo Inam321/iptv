@@ -1,15 +1,15 @@
 # Playlist status
 
-Last updated: **2026-12-05T09:56:55Z**
+Last updated: **2026-12-06T09:38:41Z**
 
 | Playlist | Streams tested | Working channels |
 |---|---:|---:|
-| India + Pakistan News | 648 | 287 |
-| India + Pakistan Music | 119 | 48 |
-| India + Pakistan Movies | 109 | 49 |
-| India + Pakistan Entertainment | 244 | 123 |
+| India + Pakistan News | 649 | 286 |
+| India + Pakistan Music | 120 | 49 |
+| India + Pakistan Movies | 110 | 49 |
+| India + Pakistan Entertainment | 246 | 119 |
 | India + Pakistan Kids | 17 | 8 |
-| Pakistan Religious | 17 | 8 |
-| International Sports | 655 | 240 |
+| Pakistan Religious | 17 | 7 |
+| International Sports | 656 | 246 |
 
-Total: **763** working channels from 1809 streams tested.
+Total: **764** working channels from 1815 streams tested.
