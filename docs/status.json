@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-07T10:43:47Z",
+  "updated_at": "2026-12-08T12:34:39Z",
   "playlists": [
     {
       "file": "news.m3u",
       "title": "India + Pakistan News",
       "streams_tested": 649,
-      "channels_working": 293,
+      "channels_working": 290,
       "kept_previous": false,
       "top_failures": {
-        "segment HTTP 404": 33,
+        "segment HTTP 404": 34,
         "HTTP 403": 23,
         "unreachable (timed out)": 14,
-        "HTTP 404": 12,
+        "HTTP 404": 13,
         "HTTP 400": 4
       }
     },
@@ -19,41 +19,41 @@
       "file": "music.m3u",
       "title": "India + Pakistan Music",
       "streams_tested": 120,
-      "channels_working": 51,
+      "channels_working": 52,
       "kept_previous": false,
       "top_failures": {
         "segment HTTP 404": 9,
-        "HTTP 404": 5,
+        "HTTP 404": 4,
         "HTTP 403": 4,
         "TimeoutError": 2,
-        "IncompleteRead": 1
+        "too little data": 1
       }
     },
     {
       "file": "movies.m3u",
       "title": "India + Pakistan Movies",
       "streams_tested": 110,
-      "channels_working": 47,
+      "channels_working": 49,
       "kept_previous": false,
       "top_failures": {
-        "segment HTTP 404": 9,
         "HTTP 403": 8,
+        "segment HTTP 404": 5,
         "unreachable ([Errno -2] Name or service not known)": 2,
-        "HTTP 504": 1,
-        "HTTP 404": 1
+        "HTTP 404": 2,
+        "HTTP 504": 1
       }
     },
     {
       "file": "entertainment.m3u",
       "title": "India + Pakistan Entertainment",
       "streams_tested": 246,
-      "channels_working": 123,
+      "channels_working": 122,
       "kept_previous": false,
       "top_failures": {
-        "HTTP 403": 12,
-        "HTTP 404": 8,
+        "HTTP 403": 13,
+        "HTTP 404": 11,
         "unreachable (timed out)": 7,
-        "segment HTTP 404": 5,
+        "segment HTTP 404": 4,
         "HTTP 400": 4
       }
     },
@@ -85,15 +85,15 @@
     {
       "file": "sports.m3u",
       "title": "International Sports",
-      "streams_tested": 668,
-      "channels_working": 254,
+      "streams_tested": 645,
+      "channels_working": 248,
       "kept_previous": false,
       "top_failures": {
-        "HTTP 403": 109,
-        "unreachable (timed out)": 57,
+        "HTTP 403": 77,
+        "unreachable (timed out)": 59,
         "segment HTTP 414": 39,
-        "HTTP 404": 29,
-        "segment HTTP 404": 19
+        "HTTP 404": 33,
+        "segment HTTP 404": 22
       }
     }
   ]
