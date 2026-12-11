@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-10T16:08:27Z",
+  "updated_at": "2026-12-11T17:20:23Z",
   "playlists": [
     {
       "file": "news.m3u",
       "title": "India + Pakistan News",
       "streams_tested": 649,
-      "channels_working": 291,
+      "channels_working": 293,
       "kept_previous": false,
       "top_failures": {
-        "segment HTTP 404": 43,
+        "segment HTTP 404": 31,
         "HTTP 403": 23,
+        "HTTP 404": 18,
         "unreachable (timed out)": 14,
-        "HTTP 404": 10,
         "HTTP 400": 4
       }
     },
@@ -19,11 +19,11 @@
       "file": "music.m3u",
       "title": "India + Pakistan Music",
       "streams_tested": 120,
-      "channels_working": 51,
+      "channels_working": 52,
       "kept_previous": false,
       "top_failures": {
         "segment HTTP 404": 9,
-        "HTTP 404": 6,
+        "HTTP 404": 4,
         "HTTP 403": 4,
         "TimeoutError": 2,
         "too little data": 1
@@ -38,32 +38,33 @@
       "top_failures": {
         "HTTP 403": 8,
         "segment HTTP 404": 6,
-        "unreachable ([Errno 104] Connection reset by peer)": 2,
+        "HTTP 404": 3,
         "HTTP 504": 1,
-        "HTTP 404": 1
+        "HTTP 503": 1
       }
     },
     {
       "file": "entertainment.m3u",
       "title": "India + Pakistan Entertainment",
       "streams_tested": 246,
-      "channels_working": 122,
+      "channels_working": 119,
       "kept_previous": false,
       "top_failures": {
-        "HTTP 403": 10,
-        "HTTP 404": 9,
-        "segment HTTP 404": 7,
+        "HTTP 404": 15,
+        "HTTP 403": 11,
         "unreachable (timed out)": 7,
-        "TimeoutError": 4
+        "TimeoutError": 5,
+        "segment HTTP 404": 4
       }
     },
     {
       "file": "kids.m3u",
       "title": "India + Pakistan Kids",
       "streams_tested": 17,
-      "channels_working": 9,
+      "channels_working": 8,
       "kept_previous": false,
       "top_failures": {
+        "segment HTTP 404": 3,
         "empty response": 3,
         "unreachable ([Errno 111] Connection refused)": 1,
         "unreachable (timed out)": 1
@@ -89,11 +90,11 @@
       "channels_working": 245,
       "kept_previous": false,
       "top_failures": {
-        "HTTP 403": 84,
-        "unreachable (timed out)": 54,
+        "HTTP 403": 78,
+        "unreachable (timed out)": 58,
         "segment HTTP 414": 39,
-        "HTTP 404": 28,
-        "segment HTTP 404": 21
+        "HTTP 404": 29,
+        "segment HTTP 404": 17
       }
     }
   ]
