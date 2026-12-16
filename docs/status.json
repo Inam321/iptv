@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-15T20:58:15Z",
+  "updated_at": "2026-12-16T12:58:24Z",
   "playlists": [
     {
       "file": "news.m3u",
       "title": "India + Pakistan News",
       "streams_tested": 649,
-      "channels_working": 291,
+      "channels_working": 289,
       "kept_previous": false,
       "top_failures": {
-        "segment HTTP 404": 40,
-        "HTTP 403": 37,
-        "HTTP 404": 18,
+        "HTTP 403": 36,
+        "segment HTTP 404": 31,
+        "HTTP 404": 20,
         "unreachable (timed out)": 14,
-        "HTTP 400": 4
+        "TimeoutError": 4
       }
     },
     {
       "file": "music.m3u",
       "title": "India + Pakistan Music",
       "streams_tested": 119,
-      "channels_working": 50,
+      "channels_working": 51,
       "kept_previous": false,
       "top_failures": {
+        "segment HTTP 404": 8,
         "HTTP 403": 7,
-        "segment HTTP 404": 5,
-        "HTTP 404": 4,
+        "HTTP 404": 3,
         "TimeoutError": 2,
         "too little data": 1
       }
@@ -37,8 +37,8 @@
       "kept_previous": false,
       "top_failures": {
         "HTTP 403": 9,
-        "segment HTTP 404": 8,
-        "HTTP 404": 1,
+        "segment HTTP 404": 6,
+        "HTTP 404": 3,
         "segment HTTP 403": 1,
         "unreachable (timed out)": 1
       }
@@ -47,11 +47,11 @@
       "file": "entertainment.m3u",
       "title": "India + Pakistan Entertainment",
       "streams_tested": 246,
-      "channels_working": 119,
+      "channels_working": 123,
       "kept_previous": false,
       "top_failures": {
-        "HTTP 403": 19,
-        "HTTP 404": 10,
+        "HTTP 403": 17,
+        "HTTP 404": 7,
         "unreachable (timed out)": 7,
         "segment HTTP 404": 4,
         "TimeoutError": 4
@@ -83,14 +83,14 @@
     {
       "file": "sports.m3u",
       "title": "International Sports",
-      "streams_tested": 657,
-      "channels_working": 259,
+      "streams_tested": 659,
+      "channels_working": 265,
       "kept_previous": false,
       "top_failures": {
-        "HTTP 403": 76,
-        "unreachable (timed out)": 64,
+        "HTTP 403": 74,
+        "unreachable (timed out)": 65,
         "segment HTTP 414": 39,
-        "HTTP 404": 31,
+        "HTTP 404": 32,
         "HTTP 400": 15
       }
     }
