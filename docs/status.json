@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-21T08:03:19Z",
+  "updated_at": "2026-12-22T08:10:51Z",
   "playlists": [
     {
       "file": "news.m3u",
       "title": "India + Pakistan News",
       "streams_tested": 649,
-      "channels_working": 286,
+      "channels_working": 287,
       "kept_previous": false,
       "top_failures": {
         "HTTP 403": 36,
-        "segment HTTP 404": 36,
-        "HTTP 404": 20,
+        "segment HTTP 404": 33,
+        "HTTP 404": 18,
         "unreachable (timed out)": 14,
-        "TimeoutError": 4
+        "TimeoutError": 5
       }
     },
     {
       "file": "music.m3u",
       "title": "India + Pakistan Music",
       "streams_tested": 119,
-      "channels_working": 52,
+      "channels_working": 51,
       "kept_previous": false,
       "top_failures": {
         "HTTP 403": 7,
+        "segment HTTP 404": 7,
         "TimeoutError": 6,
-        "segment HTTP 404": 5,
         "HTTP 404": 3,
         "too little data": 1
       }
@@ -33,27 +33,27 @@
       "file": "movies.m3u",
       "title": "India + Pakistan Movies",
       "streams_tested": 109,
-      "channels_working": 49,
+      "channels_working": 50,
       "kept_previous": false,
       "top_failures": {
         "HTTP 403": 9,
-        "segment HTTP 404": 6,
-        "segment HTTP 403": 1,
-        "HTTP 503": 1,
-        "TimeoutError": 1
+        "segment HTTP 404": 5,
+        "HTTP 404": 3,
+        "HTTP 401": 1,
+        "segment HTTP 403": 1
       }
     },
     {
       "file": "entertainment.m3u",
       "title": "India + Pakistan Entertainment",
       "streams_tested": 246,
-      "channels_working": 123,
+      "channels_working": 121,
       "kept_previous": false,
       "top_failures": {
-        "HTTP 403": 17,
-        "HTTP 404": 7,
+        "HTTP 403": 16,
+        "HTTP 404": 10,
+        "segment HTTP 404": 7,
         "unreachable (timed out)": 7,
-        "segment HTTP 404": 6,
         "TimeoutError": 5
       }
     },
@@ -64,9 +64,8 @@
       "channels_working": 8,
       "kept_previous": false,
       "top_failures": {
-        "empty response": 3,
-        "segment empty": 1,
-        "unreachable (timed out)": 1
+        "unreachable (timed out)": 4,
+        "segment HTTP 404": 1
       }
     },
     {
@@ -76,22 +75,21 @@
       "channels_working": 8,
       "kept_previous": false,
       "top_failures": {
-        "empty response": 6,
-        "unreachable (timed out)": 1
+        "unreachable (timed out)": 7
       }
     },
     {
       "file": "sports.m3u",
       "title": "International Sports",
       "streams_tested": 678,
-      "channels_working": 260,
+      "channels_working": 242,
       "kept_previous": false,
       "top_failures": {
-        "HTTP 403": 121,
-        "unreachable (timed out)": 50,
+        "HTTP 403": 127,
+        "unreachable (timed out)": 56,
         "segment HTTP 414": 39,
-        "HTTP 404": 24,
-        "segment HTTP 404": 21
+        "HTTP 404": 23,
+        "segment HTTP 404": 19
       }
     }
   ]
