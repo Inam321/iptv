@@ -1,44 +1,44 @@
 {
-  "updated_at": "2026-12-23T08:00:17Z",
+  "updated_at": "2026-12-24T08:00:57Z",
   "playlists": [
     {
       "file": "news.m3u",
       "title": "India + Pakistan News",
       "streams_tested": 649,
-      "channels_working": 290,
+      "channels_working": 286,
       "kept_previous": false,
       "top_failures": {
         "HTTP 403": 36,
-        "unreachable (timed out)": 34,
-        "segment HTTP 404": 28,
-        "HTTP 404": 16,
-        "HTTP 400": 4
+        "segment HTTP 404": 32,
+        "HTTP 404": 20,
+        "unreachable (timed out)": 14,
+        "TimeoutError": 4
       }
     },
     {
       "file": "music.m3u",
       "title": "India + Pakistan Music",
       "streams_tested": 119,
-      "channels_working": 52,
+      "channels_working": 51,
       "kept_previous": false,
       "top_failures": {
         "HTTP 403": 7,
-        "unreachable (timed out)": 7,
-        "segment HTTP 404": 6,
-        "TimeoutError": 5,
-        "HTTP 404": 3
+        "segment HTTP 404": 7,
+        "TimeoutError": 6,
+        "HTTP 404": 4,
+        "too little data": 1
       }
     },
     {
       "file": "movies.m3u",
       "title": "India + Pakistan Movies",
       "streams_tested": 109,
-      "channels_working": 46,
+      "channels_working": 44,
       "kept_previous": false,
       "top_failures": {
         "HTTP 403": 9,
-        "segment HTTP 404": 8,
-        "unreachable (timed out)": 2,
+        "HTTP 404": 8,
+        "segment HTTP 404": 6,
         "HTTP 401": 1,
         "segment HTTP 403": 1
       }
@@ -46,25 +46,26 @@
     {
       "file": "entertainment.m3u",
       "title": "India + Pakistan Entertainment",
-      "streams_tested": 246,
-      "channels_working": 119,
+      "streams_tested": 248,
+      "channels_working": 118,
       "kept_previous": false,
       "top_failures": {
         "HTTP 403": 17,
-        "unreachable (timed out)": 13,
-        "HTTP 404": 8,
-        "segment HTTP 404": 5,
-        "TimeoutError": 4
+        "HTTP 404": 12,
+        "TimeoutError": 7,
+        "unreachable (timed out)": 7,
+        "segment HTTP 404": 4
       }
     },
     {
       "file": "kids.m3u",
       "title": "India + Pakistan Kids",
       "streams_tested": 14,
-      "channels_working": 9,
+      "channels_working": 8,
       "kept_previous": false,
       "top_failures": {
         "empty response": 3,
+        "segment RemoteDisconnected": 1,
         "unreachable (timed out)": 1
       }
     },
@@ -82,12 +83,12 @@
     {
       "file": "sports.m3u",
       "title": "International Sports",
-      "streams_tested": 665,
-      "channels_working": 310,
+      "streams_tested": 662,
+      "channels_working": 306,
       "kept_previous": false,
       "top_failures": {
-        "HTTP 403": 56,
-        "unreachable (timed out)": 53,
+        "HTTP 403": 57,
+        "unreachable (timed out)": 52,
         "segment HTTP 414": 39,
         "HTTP 404": 24,
         "segment HTTP 404": 19
