@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-26T07:57:01Z",
+  "updated_at": "2026-12-27T07:57:26Z",
   "playlists": [
     {
       "file": "news.m3u",
       "title": "India + Pakistan News",
       "streams_tested": 649,
-      "channels_working": 282,
+      "channels_working": 288,
       "kept_previous": false,
       "top_failures": {
         "HTTP 403": 36,
-        "segment HTTP 404": 34,
-        "HTTP 404": 19,
+        "segment HTTP 404": 24,
+        "HTTP 404": 20,
         "unreachable (timed out)": 14,
-        "TimeoutError": 6
+        "HTTP 400": 4
       }
     },
     {
       "file": "music.m3u",
       "title": "India + Pakistan Music",
       "streams_tested": 119,
-      "channels_working": 50,
+      "channels_working": 52,
       "kept_previous": false,
       "top_failures": {
-        "segment HTTP 404": 8,
         "HTTP 403": 7,
         "TimeoutError": 6,
+        "segment HTTP 404": 5,
         "HTTP 404": 3,
         "too little data": 1
       }
@@ -32,13 +32,13 @@
     {
       "file": "movies.m3u",
       "title": "India + Pakistan Movies",
-      "streams_tested": 109,
-      "channels_working": 48,
+      "streams_tested": 111,
+      "channels_working": 49,
       "kept_previous": false,
       "top_failures": {
         "HTTP 403": 9,
-        "segment HTTP 404": 5,
-        "HTTP 404": 3,
+        "segment HTTP 404": 8,
+        "HTTP 404": 2,
         "HTTP 401": 1,
         "segment HTTP 403": 1
       }
@@ -46,14 +46,14 @@
     {
       "file": "entertainment.m3u",
       "title": "India + Pakistan Entertainment",
-      "streams_tested": 248,
-      "channels_working": 121,
+      "streams_tested": 250,
+      "channels_working": 122,
       "kept_previous": false,
       "top_failures": {
         "HTTP 403": 17,
         "HTTP 404": 9,
+        "segment HTTP 404": 7,
         "unreachable (timed out)": 7,
-        "segment HTTP 404": 5,
         "TimeoutError": 5
       }
     },
@@ -82,14 +82,14 @@
     {
       "file": "sports.m3u",
       "title": "International Sports",
-      "streams_tested": 666,
+      "streams_tested": 667,
       "channels_working": 318,
       "kept_previous": false,
       "top_failures": {
-        "HTTP 403": 51,
-        "unreachable (timed out)": 49,
+        "HTTP 403": 52,
+        "unreachable (timed out)": 47,
         "segment HTTP 414": 39,
-        "HTTP 404": 21,
+        "HTTP 404": 22,
         "segment HTTP 404": 20
       }
     }
